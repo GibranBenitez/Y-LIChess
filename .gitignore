@@ -1,0 +1,25 @@
+# --- Python bytecode / cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Board calibration backups ---
+# board_edit_ui.py's backup_and_save_json() writes a timestamped copy
+# every time you Apply a new calibration (chessboard_oldYYMMDD_HHMMSS.json).
+# We want to keep the live chessboard.json tracked, just not its backups.
+chessboard_old*.json
+
+# --- Standalone calibration tool output (chessboard_area.py __main__ block) ---
+corners.txt
+corners.json
+
+# --- Per-session runtime output ---
+# demo_ChessOpen.py's live_PATH now defaults to a "sessions" folder next to
+# the script (captures, crops, annots, PGNs) instead of an external path.
+sessions/
+
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
